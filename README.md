@@ -21,7 +21,7 @@
 
 ## About
 
-**TULPAR v2.0.0** is a community project by the **ANK4 Squadron**. It brings your hangar, squadron battle statistics, opponent scouting, live match tracking and tactical references into a single desktop app, with an English and Turkish interface you can switch between instantly.
+**TULPAR vX.X.X** is a community project by the **ANK4 Squadron**. It brings your hangar, squadron battle statistics, opponent scouting, live match tracking and tactical references into a single desktop app, with an English and Turkish interface you can switch between instantly.
 
 This repository is the **official public download and auto-updater channel**. It contains the compiled Windows installers and their SHA-256 checksums. Source code is hosted separately.
 
@@ -103,7 +103,7 @@ TULPAR (formerly Anka Hub) is an independent community project. It is **not affi
 
 <br>
 
-**TULPAR v2.0.0** (eski adıyla Anka Hub), ANK4 Squadron topluluğunun geliştirdiği ücretsiz ve bağımsız bir War Thunder yardımcı uygulamasıdır (Windows x64). Eski Türk mitolojisindeki kanatlı savaş atı Tulpar, kara ve hava gücünün birleşimini simgeler.
+**TULPAR vX.X.X** (eski adıyla Anka Hub), ANK4 Squadron topluluğunun geliştirdiği ücretsiz ve bağımsız bir War Thunder yardımcı uygulamasıdır (Windows x64). Eski Türk mitolojisindeki kanatlı savaş atı Tulpar, kara ve hava gücünün birleşimini simgeler.
 
 **Özellikler:**
 - **Hangar & Araç Kataloğu:** Tüm ülkelerde sahip olunan, fullenmiş, araştırılan, favori ve nadir araç takibi.
